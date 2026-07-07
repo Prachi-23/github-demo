@@ -1,3 +1,3 @@
 # github-demo
 This is a demo git repository.
-Author- PRACHI
+Author- PRACHI.
